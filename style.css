@@ -1,0 +1,70 @@
+h1{
+    color:black;
+    background-color: skyblue;
+    text-align: center;
+    text-decoration: underline;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: black 2px 2px;
+    font-weight: 250;
+    border:black 150px;
+    
+    
+    
+    
+    
+}
+h2{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 25px;
+    border: black;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 1px;
+    transform: scale(1.0);
+    display: block;
+    margin: 20px auto;
+    
+    border: 3px solid black;
+}
+
+div{
+    border: 1px solid black;
+    padding: 6px 0;
+    margin: 10px 0;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 8px;
+    background-color: skyblue;
+
+}
+body{
+    
+    
+    background-image:url("../OneDrive/Pictures/Screenshots/ssc white.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content:center;
+    align-items: center;
+    display: flex;
+
+}
+p{
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 23px;
+    background-color: skyblue;
+    border: 1px solid black;
+      text-align: center;
+    margin-bottom: 8px;
+    margin: 10px 0;
+    padding: 6px 0;
+}
